@@ -1,0 +1,11 @@
+name = "pichost-backend"
+main = "worker.js"
+compatibility_date = "2026-03-10"
+
+[vars]
+TELEGRAM_BOT_TOKEN = "8292020929:AAHe0KW1bFHWtNNbs7yF8otztbTK_jnXQnQ"
+TELEGRAM_CHAT_ID = "1605936016"
+
+[[kv_namespaces]]
+binding = "IMG_KV"
+id = "a11d66fb4fe84bf18b1349281a823359"
